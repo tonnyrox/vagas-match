@@ -2,7 +2,7 @@
 
 > Extensão que mostra em **tempo real** o match entre seu currículo e vagas de
 > emprego (LinkedIn, Indeed, Jobbol). Analisa a vaga e indica se vale aplicar.
-> Versão do manifest: **1.8.0** · Autor: tonnyrox.
+> Versão do manifest: **1.7.7** · Autor: tonnyrox.
 
 ---
 
@@ -24,9 +24,7 @@
 
 1. `chrome://extensions/` → ativar **Modo do desenvolvedor**.
 2. **Carregar extensão sem compactar** → selecionar a pasta do projeto:
-   ```
-   C:\Users\Tonny\Downloads\extensao_trabalho_google\
-   ```
+   (a pasta onde você baixou/clonou este repositório)
 3. O ícone "VM" aparece na barra. Recarregue sempre que editar `content.js`/`config.js`.
 
 ---
